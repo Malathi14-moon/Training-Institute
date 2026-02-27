@@ -7,7 +7,7 @@ const contactInfo = [
   {
     icon: MapPin,
     label: 'Address',
-    value: '4th Floor, Tech Park, Koramangala, Bengaluru – 560034, Karnataka',
+    value: '4th Floor, Tech Park, Chennai– 560034, Tamilnadu',
     color: 'text-brand-500',
     bg: 'bg-brand-50',
   },
